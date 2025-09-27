@@ -4,12 +4,12 @@
  */
 export async function up(knex) {
   return knex.schema.createTable("pedidos", table => {
-    table.increments("id").primary(); // id como PK
-    table.date("data_pedido").notNullable(); // data do pedido
-    table.integer("id_cliente").unsigned().notNullable() // FK para clientes
+    table.increments("id").primary(); 
+    table.date("data_pedido").notNullable();
+    table.integer("id_cliente").unsigned().notNullable()
       .references("id").inTable("clientes")
       .onDelete("CASCADE");
-    table.decimal("valor_total", 10, 2).notNullable(); // valor total do pedido
+    table.decimal("valor_total", 10, 2).notNullable(); 
   });
 }
 

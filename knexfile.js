@@ -1,12 +1,12 @@
-// knexfile.js
+
 export default {
   development: {
     client: "mysql2",
     connection: {
-      host: "127.0.0.1",     // your DB host
-      user: "root",          // your DB user
-      password: "User-12910", // your DB password
-      database: "LucasTrabalho02"    // the DB you created
+      host: "127.0.0.1",   
+      user: "root",          
+      password: "User-12910", 
+      database: "LucasTrabalho02"    
     },
     migrations: {
       directory: "./src/database/migrations"
